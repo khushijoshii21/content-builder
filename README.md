@@ -3,6 +3,7 @@
 A dynamic personal content page builder built with React + Vite + Tailwind CSS.
 
 ## Live Demo
+https://content-builder-psi.vercel.app
 
 ## Features
 - Drag and drop blocks to reorder them on the canvas
